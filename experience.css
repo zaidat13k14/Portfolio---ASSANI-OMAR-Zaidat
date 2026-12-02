@@ -1,0 +1,284 @@
+
+/* STYLE GÉNÉRAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+
+    background-color: #FBEED7;
+    color: #351018;
+    font-family: Arial, sans-serif;
+}
+
+
+/* HEADER ET NAVIGATION */
+
+header {
+    background-color: #7B1B38;
+    padding: 25px 7%;
+    border-bottom: 2px solid rgba(251, 238, 215, 0.7);
+}
+
+nav ul {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 35px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    display: inline-block;
+    padding: 5px 0;
+    color: #FBEED7;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: white;
+    text-decoration: underline;
+    text-underline-offset: 7px;
+}
+
+
+/* CONTENU PRINCIPAL */
+
+main {
+    flex: 1;
+}
+
+
+/* INTRODUCTION */
+
+#experience {
+    padding: 75px 10%;
+}
+
+.experience-intro {
+    max-width: 750px;
+    margin: 0 auto 65px;
+    text-align: center;
+}
+
+.subtitle {
+    color: #7B1B38;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.experience-intro h1 {
+    color: #7B1B38;
+    font-size: 46px;
+    margin-bottom: 20px;
+}
+
+.experience-intro h1 span {
+    color: #351018;
+}
+
+.intro-text {
+    max-width: 650px;
+    margin: auto;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #60444A;
+}
+
+
+/* FORMATIONS */
+
+.timeline {
+    max-width: 900px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.experience-card {
+    display: grid;
+    grid-template-columns: 160px 1fr;
+    gap: 35px;
+    align-items: start;
+
+    background-color: #FFF9EF;
+    border: 1px solid #E8D4B8;
+    border-left: 5px solid #7B1B38;
+    border-radius: 8px;
+    padding: 35px;
+
+    box-shadow: 0 6px 20px rgba(53, 16, 24, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.experience-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(53, 16, 24, 0.13);
+}
+
+
+/* DATE */
+
+.experience-date {
+    color: #7B1B38;
+    font-size: 15px;
+    font-weight: bold;
+    padding-top: 5px;
+}
+
+
+/* CONTENU DES FORMATIONS */
+
+.experience-type {
+    color: #9A6B58;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+}
+
+.experience-content h2 {
+    color: #7B1B38;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.school {
+    color: #351018;
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.experience-description {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #60444A;
+    max-width: 600px;
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: #351018;
+    color: #FBEED7;
+    padding: 25px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    border-top: 2px solid rgba(251, 238, 215, 0.7);
+}
+
+footer a {
+    color: #FBEED7;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+footer a:hover {
+    color: white;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+
+/* TABLETTES */
+
+@media screen and (max-width: 850px) {
+
+    #experience {
+        padding: 60px 6%;
+    }
+
+    .experience-card {
+        grid-template-columns: 120px 1fr;
+        gap: 25px;
+        padding: 30px;
+    }
+
+    .experience-intro h1 {
+        font-size: 40px;
+    }
+
+}
+
+
+/* TÉLÉPHONES */
+
+@media screen and (max-width: 550px) {
+
+    header {
+        padding: 20px 10px;
+    }
+
+    nav ul {
+        justify-content: center;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    #experience {
+        padding: 45px 18px;
+    }
+
+    .experience-intro {
+        margin-bottom: 40px;
+    }
+
+    .experience-intro h1 {
+        font-size: 34px;
+    }
+
+    .intro-text {
+        font-size: 14px;
+    }
+
+    .experience-card {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        padding: 25px 20px;
+    }
+
+    .experience-date {
+        font-size: 13px;
+    }
+
+    .experience-content h2 {
+        font-size: 21px;
+    }
+
+    .experience-description {
+        font-size: 14px;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+}

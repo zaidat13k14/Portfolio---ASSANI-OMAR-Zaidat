@@ -1,0 +1,293 @@
+
+/* STYLE GÉNÉRAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #FBEED7;
+    color: #351018;
+    font-family: Arial, sans-serif;
+}
+
+
+/* HEADER ET NAVIGATION */
+
+header {
+    background-color: #7B1B38;
+    padding: 25px 7%;
+    border-bottom: 2px solid rgba(251, 238, 215, 0.7);
+}
+
+nav ul {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    list-style: none;
+    gap: 35px;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    display: inline-block;
+    color: #FBEED7;
+    text-decoration: none;
+    font-size: 15px;
+    padding: 5px 0;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: white;
+    text-decoration: underline;
+    text-underline-offset: 7px;
+}
+
+
+/* CONTENU PRINCIPAL */
+
+main {
+    flex: 1;
+}
+
+
+/* SECTION COMPÉTENCES */
+
+#skills {
+    padding: 75px 8%;
+}
+
+
+/* INTRODUCTION */
+
+.skills-intro {
+    max-width: 750px;
+    margin: 0 auto 65px;
+    text-align: center;
+}
+
+.subtitle {
+    color: #7B1B38;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.skills-intro h1 {
+    font-size: 46px;
+    color: #7B1B38;
+    margin-bottom: 20px;
+}
+
+.skills-intro h1 span {
+    color: #351018;
+}
+
+.intro-text {
+    max-width: 650px;
+    margin: auto;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #60444A;
+}
+
+.decoration-line {
+    width: 75px;
+    height: 3px;
+    background-color: #7B1B38;
+    margin: 30px auto 0;
+    border-radius: 5px;
+}
+
+
+/* CARTES DE COMPÉTENCES */
+
+.skills-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 30px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.skill-card {
+    background-color: #FFF9EF;
+    width: 220px;
+    padding: 35px 20px;
+    border: 1px solid #E8D4B8;
+    border-top: 5px solid #7B1B38;
+    border-radius: 8px;
+    box-shadow: 0 6px 20px rgba(53, 16, 24, 0.08);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(53, 16, 24, 0.13);
+}
+
+
+/* CERCLES DE PROGRESSION */
+
+.cambembert {
+    width: 125px;
+    height: 125px;
+    border-radius: 50%;
+    background: conic-gradient(
+        #7B1B38 var(--niveau),
+        #FBEED7 var(--niveau)
+    );
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 25px;
+    position: relative;
+}
+
+.cambembert::before {
+    content: "";
+    position: absolute;
+    width: 95px;
+    height: 95px;
+    background-color: #FFF9EF;
+    border-radius: 50%;
+}
+
+.cambembert span {
+    position: relative;
+    z-index: 1;
+    color: #7B1B38;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+
+/* TEXTES DES CARTES */
+
+.skill-card h2 {
+    color: #7B1B38;
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.skill-card p {
+    color: #60444A;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: #351018;
+    color: #FBEED7;
+    padding: 25px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    border-top: 2px solid rgba(251, 238, 215, 0.7);
+}
+
+footer a {
+    color: #FBEED7;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+footer a:hover {
+    color: white;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+
+/* TABLETTES */
+
+@media screen and (max-width: 850px) {
+
+    #skills {
+        padding: 60px 6%;
+    }
+
+    .skills-intro h1 {
+        font-size: 40px;
+    }
+
+    .skills-container {
+        gap: 20px;
+    }
+
+    .skill-card {
+        width: 100%;
+        max-width: 300px;
+    }
+}
+
+
+/* TÉLÉPHONES */
+
+@media screen and (max-width: 550px) {
+
+    header {
+        padding: 20px 10px;
+    }
+
+    nav ul {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    #skills {
+        padding: 45px 18px;
+    }
+
+    .skills-intro {
+        margin-bottom: 45px;
+    }
+
+    .skills-intro h1 {
+        font-size: 34px;
+    }
+
+    .intro-text {
+        font-size: 14px;
+    }
+
+    .skills-container {
+        gap: 20px;
+    }
+
+    .skill-card {
+        max-width: 100%;
+        padding: 30px 20px;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+}
